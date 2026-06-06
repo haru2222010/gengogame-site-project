@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lost letters</title>
+    <script src="main.js"></script>
+</head>
+<body>
+    <h2>Lost lettersゲームとは</h2>
+    <p>
+        このゲームは、残像に口紅を の発想に影響を受けて制作した言葉遊びゲームです。
+        『残像に口紅を』では、文字が世界から消えることで、その文字を含む言葉や概念も失われていきます。
+        本ゲームでは、そのアイデアをもとに「使える文字が少しずつ減っていく中で、どれだけ言葉を紡げるか」に挑戦します。
+        友達と一緒に制限された会話をする、制限されたしりとり、あるいは一人でどれだけ多くの言葉を作れるか挑戦してみてください。
+    </p>
+
+    <h2>遊び方</h2>
+    <p>
+     ゲームが進むにつれて、５０音の文字が1つずつ使用禁止になります。
+     残された文字だけを使って言葉を考え続けましょう。
+     普段は意識しない限られた条件の中で言葉を生み出す面白さを体験してください。
+    </p>
+
+    <h3>注意</h3>
+    <p>
+     このゲームは『残像に口紅を』に着想を得たファンメイド作品です。
+     原作の物語や登場人物を再現したものではありません。
+    </p>
+
+    <style>
+        body { font-family: system-ui, "Hiragino Kaku Gothic ProN", Meiryo, sans-serif; padding:20px; }
+        #controls { margin-bottom:12px; }
+        #grid { display:grid; grid-template-columns: repeat(5, 64px); gap:8px; max-width:360px; }
+        .cell { display:flex; align-items:center; justify-content:center; width:64px; height:64px; border-radius:6px; background:#f5f5f5; cursor:default; user-select:none; font-size:26px; }
+        .highlight { background:#ffeb3b; color:#c62828; font-weight:700; transform:scale(1.08); transition: transform .18s ease, background .18s ease; }
+    </style>
+    
+</body>
+</html>
+    <div id="controls">
+        <label>間隔(秒): <input id="interval" type="number" min="0.5" step="0.5" value="2"></label>
+        <button id="startBtn">開始</button>
+        <button id="stopBtn" disabled>停止</button>
+        <button id="clearBtn">クリア</button>
+        <span id="count" style="margin-left:12px;">ハイライト:0</span>
+    </div>
+    <div id="grid"></div>
